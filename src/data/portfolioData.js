@@ -111,3 +111,38 @@ export const artData = {
   ],
   note: "A collection of personal explorations. More work coming soon.",
 };
+
+// Contact Section Data
+
+export const contactData = {
+  eyebrow: "05 / GET IN TOUCH",
+
+  heading: ["Have a project", "or opportunity?"],
+  
+  description:
+    "I'm always open to discussing interesting opportunities, collaborating on projects and connecting with people in technology.",
+
+  email: "vaibhavshakya17@gmail.com",
+
+  socialLinks: [
+    {
+      id: 1,
+      name: "GitHub",
+      url: "https://github.com/VaibhavShakya26",
+    },
+    {
+      id: 2,
+      name: "LinkedIn",
+      url: "https://www.linkedin.com/in/vaibhav-shakya-806236257",
+    },
+    {
+      id: 3,
+      name: "Instagram",
+      url: "https://www.instagram.com/_art_by_v_1?cnvx=MzEzNTN6eG91Y255",
+    },
+  ],
+
+  footerText: "Designed and built with React.",
+  copyright: "© 2026 Vaibhav Shakya. All rights reserved.",
+};
+
