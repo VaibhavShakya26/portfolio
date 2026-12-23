@@ -30,3 +30,36 @@ export const aboutData = {
     },
   ],
 };
+
+
+export const skillsData = {
+  eyebrow: "02 / WHAT I WORK WITH",
+
+  heading: ["My technical", "toolkit."],
+
+  description:
+    "Technologies and tools I'm exploring and using to build digital experiences.",
+
+  categories: [
+    {
+      id: 1,
+      title: "Programming Languages",
+      skills: ["JavaScript", "Java", "Python", "C"],
+    },
+    {
+      id: 2,
+      title: "Frontend Development",
+      skills: ["HTML5", "CSS3", "React", "Responsive Design"],
+    },
+    {
+      id: 3,
+      title: "Backend Development",
+      skills: ["Node.js", "Express.js", "Flask", "REST APIs"],
+    },
+    {
+      id: 4,
+      title: "Tools & Technologies",
+      skills: ["Git", "GitHub", "VS Code", "MySQL"],
+    },
+  ],
+};
