@@ -1,3 +1,5 @@
+// About Section Data
+
 export const aboutData = {
   eyebrow: "01 / ABOUT ME",
 
@@ -31,6 +33,7 @@ export const aboutData = {
   ],
 };
 
+// Skills Section Data
 
 export const skillsData = {
   eyebrow: "02 / WHAT I WORK WITH",
@@ -62,4 +65,49 @@ export const skillsData = {
       skills: ["Git", "GitHub", "VS Code", "MySQL"],
     },
   ],
+};
+
+// Projects Section Data
+
+export const projectsData = {
+  eyebrow: "03 / SELECTED WORK",
+  heading: ["Things I'm", "working towards."],
+  description:
+    "I'm currently developing my skills and working towards building projects that solve real-world problems. This space will soon showcase my work.",
+  placeholder: {
+    symbol: "✳",
+    title: "MY NEXT PROJECT",
+    subtitle: "COMING SOON",
+  },
+  projects: [],
+};
+
+// Art Section Data
+
+export const artData = {
+  eyebrow: "04 / BEYOND THE CODE",
+  heading: ["A creative", "side of me."],
+  description:
+    "Outside the world of technology, I enjoy drawing and exploring creativity through art. Here's a space for some of my personal work.",
+  items: [
+    {
+      id: 1,
+      title: "Portrait Studies",
+      type: "PENCIL WORK",
+      image: null,
+    },
+    {
+      id: 2,
+      title: "Sketchbook",
+      type: "PERSONAL STUDIES",
+      image: null,
+    },
+    {
+      id: 3,
+      title: "Creative Experiments",
+      type: "EXPLORATIONS",
+      image: null,
+    },
+  ],
+  note: "A collection of personal explorations. More work coming soon.",
 };
