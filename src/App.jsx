@@ -1,5 +1,10 @@
 import Navbar from "./components/Navbar";
 import Hero from "./components/Hero";
+import About from "./components/About";
+import Skills from "./components/Skills";
+import Projects from "./components/Projects";
+import Art from "./components/Art";
+import Contact from "./components/Contact";
 
 function App() {
   return (
@@ -9,21 +14,15 @@ function App() {
       <main>
         <Hero />
 
-        <section id="about" className="placeholder-section">
-          <p>ABOUT SECTION — COMING SOON</p>
-        </section>
+        <About />
 
-        <section id="skills" className="placeholder-section">
-          <p>SKILLS SECTION — COMING SOON</p>
-        </section>
+        <Skills />
 
-        <section id="projects" className="placeholder-section">
-          <p>PROJECTS SECTION — COMING SOON</p>
-        </section>
+        <Projects />
 
-        <section id="contact" className="placeholder-section">
-          <p>CONTACT SECTION — COMING SOON</p>
-        </section>
+        <Art />
+
+        <Contact />
       </main>
     </>
   );

@@ -1,29 +1,27 @@
+import { aboutData } from "../data/portfolioData";
 
 function About() {
   return (
     <section className="about section-container" id="about">
       <div className="about-heading">
-        <p className="section-eyebrow">01 / ABOUT ME</p>
+        <p className="section-eyebrow">
+          {aboutData.eyebrow}
+        </p>
 
         <h2>
-          A little about
+          {aboutData.heading[0]}
           <br />
-          <span>who I am.</span>
+          <span>{aboutData.heading[1]}</span>
         </h2>
       </div>
 
       <div className="about-content">
         <p className="about-intro">
-          I'm a developer who enjoys exploring technology,
-          solving problems and turning ideas into practical
-          digital experiences.
+          {aboutData.introduction}
         </p>
 
         <p className="about-description">
-          This is a placeholder introduction. Here we'll
-          eventually talk about my academic background,
-          technical interests, projects and the things that
-          motivate me to keep learning.
+          {aboutData.description}
         </p>
 
         <a href="#projects" className="about-link">
@@ -32,23 +30,17 @@ function About() {
       </div>
 
       <div className="about-highlights">
-        <div className="highlight-item">
-          <span className="highlight-number">01</span>
-          <h3>Problem Solving</h3>
-          <p>Enjoying logical challenges and finding solutions.</p>
-        </div>
+        {aboutData.highlights.map((item) => (
+          <div className="highlight-item" key={item.id}>
+            <span className="highlight-number">
+              {String(item.id).padStart(2, "0")}
+            </span>
 
-        <div className="highlight-item">
-          <span className="highlight-number">02</span>
-          <h3>Continuous Learning</h3>
-          <p>Exploring new technologies and improving skills.</p>
-        </div>
+            <h3>{item.title}</h3>
 
-        <div className="highlight-item">
-          <span className="highlight-number">03</span>
-          <h3>Creative Thinking</h3>
-          <p>Combining creativity with technical thinking.</p>
-        </div>
+            <p>{item.description}</p>
+          </div>
+        ))}
       </div>
     </section>
   );
